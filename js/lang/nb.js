@@ -95,7 +95,6 @@
     "Die 30-s-Vorschauen und Cover kommen direkt von deezer.com – dafür ruft dein Browser Deezer auf.": "Forhåndsvisningene på 30 s og coverne kommer rett fra deezer.com – nettleseren din kontakter Deezer for det.",
     "Die App speichert getrennt vom Browser: Einstellungen und Anmeldungen gibst du dort einmal neu ein.": "Appen lagrer data separat fra nettleseren: der legger du inn innstillinger og innlogginger én gang til.",
     "Die größten Hits jetzt": "De største hitene nå",
-    "Die Lautstärke stellst du direkt im Spiel ein. Die Musik startet bei jeder Aufgabe von selbst.": "Volumet stiller du direkte i spillet. Musikken starter av seg selv ved hver oppgave.",
     "Die Neuerungen konnten nicht geladen werden.": "Kunne ikke laste nyhetene.",
     "Die Orte sind Stimmung": "Stedene gir stemning",
     "Die Songliste konnte nicht geladen werden.": "Sanglisten kunne ikke lastes inn.",
@@ -157,8 +156,6 @@
     "Künstler-Erfolge": "Artistprestasjoner",
     "Künstler-Tour": "Artistturné",
     "Künstler-Touren": "Artistturneer",
-    "Kurze Töne bei richtig und falsch, Konfetti bei drei Sternen": "Korte lyder ved riktig og feil, konfetti ved tre stjerner",
-    "Kurzes Brummen bei einem Fehler (nur auf Handys, die das können)": "En kort summing ved feil (bare på mobiler som støtter det)",
     "Lade Songs…": "Laster sanger …",
     "Latin": "Latin",
     "Lautstärke": "Volum",
@@ -257,8 +254,6 @@
     "Tippe auf „Hinzufügen“.": "Trykk på «Legg til».",
     "Tippe auf „Teilen“": "Trykk på «Del»",
     "Tippen: nochmal von vorn": "Trykk: fra starten igjen",
-    "Töne & Bewegung": "Lyder og bevegelse",
-    "Töne & Konfetti": "Lyder og konfetti",
     "Töne an": "Lyder på",
     "Töne aus": "Lyder av",
     "Tour beendet": "Turneen fullført",
@@ -349,5 +344,7 @@
     "Weihnachten der 2010er": "2010-tallets jul",
     "Der Jahresrückblick: die größten Hits des Jahres": "Årets tilbakeblikk: årets største hits",
     "Heiligabend-Finale": "Julaftensfinale",
+    // Töne und Vibration (Jukebox)
+    "Töne und Vibration stellst du in der Jukebox ein.": "Lyder og vibrasjon stiller du inn i Jukeboxen.",
   }
 };

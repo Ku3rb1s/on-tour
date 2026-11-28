@@ -95,7 +95,6 @@
     "Die 30-s-Vorschauen und Cover kommen direkt von deezer.com – dafür ruft dein Browser Deezer auf.": "The 30-second previews and covers come straight from deezer.com – your browser contacts Deezer for that.",
     "Die App speichert getrennt vom Browser: Einstellungen und Anmeldungen gibst du dort einmal neu ein.": "The app stores its data separately from the browser: enter your settings and sign-ins there once more.",
     "Die größten Hits jetzt": "The biggest hits right now",
-    "Die Lautstärke stellst du direkt im Spiel ein. Die Musik startet bei jeder Aufgabe von selbst.": "You set the volume right in the game. The music starts by itself for every task.",
     "Die Neuerungen konnten nicht geladen werden.": "Couldn't load what's new.",
     "Die Orte sind Stimmung": "The places set the mood",
     "Die Songliste konnte nicht geladen werden.": "The song list couldn’t be loaded.",
@@ -157,8 +156,6 @@
     "Künstler-Erfolge": "Artist achievements",
     "Künstler-Tour": "Artist tour",
     "Künstler-Touren": "Artist tours",
-    "Kurze Töne bei richtig und falsch, Konfetti bei drei Sternen": "Short sounds for right and wrong, confetti for three stars",
-    "Kurzes Brummen bei einem Fehler (nur auf Handys, die das können)": "A short buzz on a mistake (only on phones that support it)",
     "Lade Songs…": "Loading songs…",
     "Latin": "Latin",
     "Lautstärke": "Volume",
@@ -257,8 +254,6 @@
     "Tippe auf „Hinzufügen“.": "Tap “Add”.",
     "Tippe auf „Teilen“": "Tap “Share”",
     "Tippen: nochmal von vorn": "Tap: play from the start",
-    "Töne & Bewegung": "Sounds & motion",
-    "Töne & Konfetti": "Sounds & confetti",
     "Töne an": "Sounds on",
     "Töne aus": "Sounds off",
     "Tour beendet": "Tour complete",
@@ -349,5 +344,7 @@
     "Weihnachten der 2010er": "Christmas of the 2010s",
     "Der Jahresrückblick: die größten Hits des Jahres": "The year in review: the biggest hits of the year",
     "Heiligabend-Finale": "Christmas Eve finale",
+    // Töne und Vibration (Jukebox)
+    "Töne und Vibration stellst du in der Jukebox ein.": "You set sounds and vibration in the Jukebox.",
   }
 };

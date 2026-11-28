@@ -95,7 +95,6 @@
     "Die 30-s-Vorschauen und Cover kommen direkt von deezer.com – dafür ruft dein Browser Deezer auf.": "Los avances de 30 s y las portadas vienen directamente de deezer.com – para ello tu navegador contacta con Deezer.",
     "Die App speichert getrennt vom Browser: Einstellungen und Anmeldungen gibst du dort einmal neu ein.": "La app guarda sus datos aparte del navegador: allí tendrás que volver a introducir tus ajustes e inicios de sesión una vez.",
     "Die größten Hits jetzt": "Los mayores éxitos de ahora",
-    "Die Lautstärke stellst du direkt im Spiel ein. Die Musik startet bei jeder Aufgabe von selbst.": "El volumen se ajusta directamente en el juego. La música empieza sola en cada prueba.",
     "Die Neuerungen konnten nicht geladen werden.": "No se pudieron cargar las novedades.",
     "Die Orte sind Stimmung": "Los lugares dan ambiente",
     "Die Songliste konnte nicht geladen werden.": "No se pudo cargar la lista de canciones.",
@@ -157,8 +156,6 @@
     "Künstler-Erfolge": "Logros de artistas",
     "Künstler-Tour": "Gira de artista",
     "Künstler-Touren": "Giras de artistas",
-    "Kurze Töne bei richtig und falsch, Konfetti bei drei Sternen": "Sonidos cortos al acertar y fallar, confeti con tres estrellas",
-    "Kurzes Brummen bei einem Fehler (nur auf Handys, die das können)": "Una vibración corta al fallar (solo en móviles compatibles)",
     "Lade Songs…": "Cargando canciones…",
     "Latin": "Latino",
     "Lautstärke": "Volumen",
@@ -257,8 +254,6 @@
     "Tippe auf „Hinzufügen“.": "Toca «Añadir».",
     "Tippe auf „Teilen“": "Toca «Compartir»",
     "Tippen: nochmal von vorn": "Toca: desde el principio",
-    "Töne & Bewegung": "Sonidos y movimiento",
-    "Töne & Konfetti": "Sonidos y confeti",
     "Töne an": "Sonidos activados",
     "Töne aus": "Sonidos desactivados",
     "Tour beendet": "Gira completada",
@@ -349,5 +344,7 @@
     "Weihnachten der 2010er": "La Navidad de los 2010",
     "Der Jahresrückblick: die größten Hits des Jahres": "El resumen del año: los mayores éxitos",
     "Heiligabend-Finale": "Final de Nochebuena",
+    // Töne und Vibration (Jukebox)
+    "Töne und Vibration stellst du in der Jukebox ein.": "Los sonidos y la vibración se ajustan en la Jukebox.",
   }
 };

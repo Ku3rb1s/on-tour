@@ -3,7 +3,7 @@
    gezogen aus 12 fest gebauten (data/tour.json, scripts/build-data.js): Erkennen (4 Titel), Älter oder neuer, Hit or Miss
    (Behauptung wie in Hit or Miss), Gold-Frage (Wer singt? / Aus welchem Jahr?). Keine Leben, nur Sterne:
    1 Stern ab 3 richtigen, 2 ab 5, 3 bei allen 6. Mit 1 Stern ist die nächste Station offen. Konzept: KONZEPT.md */
-const APP_VERSION = '1.4.5', APP_DATE = '28.11.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
+const APP_VERSION = '1.4.6', APP_DATE = '28.11.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
 // Eigene Version für data/tour.json – nur erhöhen, wenn sich die Songdaten geändert haben (scripts/build-data.js)
 const DATA_V = 'd22';
 const $ = s => document.querySelector(s);
@@ -45,7 +45,10 @@ const sharedTheme = {
   get() { try { return JSON.parse(localStorage.getItem('mq.theme')) || 'graphit'; } catch { return 'graphit'; } },
   set(v) { try { localStorage.setItem('mq.theme', JSON.stringify(v)); } catch {} },
 };
-const opt = { sfx: LS.get('sfx', true), vib: LS.get('vib', true), vol: LS.get('vol', 80), muted: false, theme: sharedTheme.get() };
+const opt = { vol: LS.get('vol', 80), muted: false, theme: sharedTheme.get() };
+// Töne und Vibration gelten für alle Spiele und werden in der Jukebox eingestellt (Prefs in js/profile.js)
+Object.defineProperty(opt, 'sfx', { get: () => Prefs.sfx, enumerable: true });
+Object.defineProperty(opt, 'vib', { get: () => Prefs.vib, enumerable: true });
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -917,8 +920,6 @@ function applyTheme() {
   $('#themeRow').innerHTML = THEMES.map(([id, name, a, b]) => `<button class="theme-pick ${th === id ? 'on' : ''}" data-theme-pick="${id}"><i style="background:linear-gradient(135deg,${a},${b})"></i>${tx(name)}</button>`).join('');
 }
 function renderSettings() {
-  $('#setSfx').checked = !!opt.sfx; $('#setVib').checked = !!opt.vib;
-  $('#subHelp').textContent = [opt.sfx ? 'Töne an' : 'Töne aus', opt.vib ? 'Vibration an' : 'Vibration aus'].map(s => tx(s)).join(' · ');
   $('#subDesign').textContent = tx((THEMES.find(x => x[0] === opt.theme) || THEMES[0])[1]);
   $('#langSel').innerHTML = langOptions();
   $('#subStats').textContent = tx('{n} von {m} Sternen', { n: totalStars(tourOf()), m: STATIONS.length * 3 }) + ' · ' + tx('{n} Stationen geschafft', { n: doneCount(tourOf()) });
@@ -1015,8 +1016,6 @@ $('#navBack').onclick = () => goPage('main', true);
 $('#profEmoji').onclick = () => Profile.pick(e => { $('#profEmoji').textContent = e; });
 $('#profName').oninput = () => Profile.set({ name: $('#profName').value });
 $('#profName').onkeydown = e => { if (e.key === 'Enter') $('#profName').blur(); };
-$('#setSfx').onchange = e => { opt.sfx = e.target.checked; LS.set('sfx', opt.sfx); renderSettings(); sound('ok'); };
-$('#setVib').onchange = e => { opt.vib = e.target.checked; LS.set('vib', opt.vib); renderSettings(); if (opt.vib && navigator.vibrate) navigator.vibrate(60); };
 $('#vol').oninput = e => { opt.vol = +e.target.value; opt.muted = false; LS.set('vol', opt.vol); applyVol(); };
 $('#volMute').onclick = () => { opt.muted = !opt.muted; applyVol(); };
 $('#themeRow').onclick = e => { const b = e.target.closest('[data-theme-pick]'); if (!b) return; opt.theme = b.dataset.themePick; sharedTheme.set(opt.theme); renderSettings(); };

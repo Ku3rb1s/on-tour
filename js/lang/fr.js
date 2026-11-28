@@ -95,7 +95,6 @@
     "Die 30-s-Vorschauen und Cover kommen direkt von deezer.com – dafür ruft dein Browser Deezer auf.": "Les extraits de 30 s et les pochettes viennent directement de deezer.com – ton navigateur contacte Deezer pour cela.",
     "Die App speichert getrennt vom Browser: Einstellungen und Anmeldungen gibst du dort einmal neu ein.": "L’app enregistre ses données séparément du navigateur : saisis-y une nouvelle fois tes réglages et connexions.",
     "Die größten Hits jetzt": "Les plus grands tubes du moment",
-    "Die Lautstärke stellst du direkt im Spiel ein. Die Musik startet bei jeder Aufgabe von selbst.": "Le volume se règle directement dans le jeu. La musique démarre toute seule à chaque épreuve.",
     "Die Neuerungen konnten nicht geladen werden.": "Impossible de charger les nouveautés.",
     "Die Orte sind Stimmung": "Les lieux donnent l’ambiance",
     "Die Songliste konnte nicht geladen werden.": "Impossible de charger la liste des morceaux.",
@@ -157,8 +156,6 @@
     "Künstler-Erfolge": "Succès d’artistes",
     "Künstler-Tour": "Tournée d’artiste",
     "Künstler-Touren": "Tournées d’artistes",
-    "Kurze Töne bei richtig und falsch, Konfetti bei drei Sternen": "Petits sons pour juste et faux, confettis pour trois étoiles",
-    "Kurzes Brummen bei einem Fehler (nur auf Handys, die das können)": "Petite vibration en cas d’erreur (seulement sur les téléphones compatibles)",
     "Lade Songs…": "Chargement des titres…",
     "Latin": "Latino",
     "Lautstärke": "Volume",
@@ -257,8 +254,6 @@
     "Tippe auf „Hinzufügen“.": "Touche « Ajouter ».",
     "Tippe auf „Teilen“": "Touche « Partager »",
     "Tippen: nochmal von vorn": "Touche : reprendre du début",
-    "Töne & Bewegung": "Sons & mouvement",
-    "Töne & Konfetti": "Sons et confettis",
     "Töne an": "Sons activés",
     "Töne aus": "Sons désactivés",
     "Tour beendet": "Tournée terminée",
@@ -349,5 +344,7 @@
     "Weihnachten der 2010er": "Le Noël des années 2010",
     "Der Jahresrückblick: die größten Hits des Jahres": "La rétrospective : les plus grands tubes de l’année",
     "Heiligabend-Finale": "La finale du réveillon",
+    // Töne und Vibration (Jukebox)
+    "Töne und Vibration stellst du in der Jukebox ein.": "Les sons et la vibration se règlent dans la Jukebox.",
   }
 };
