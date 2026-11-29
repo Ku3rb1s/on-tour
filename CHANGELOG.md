@@ -1,5 +1,8 @@
 # Neuerungen
 
+## 1.4.8 – 29.11.2026
+- Statistik: „Türchen-Serie: 1 Tag“ statt „1 Tage“
+
 ## 1.4.7 – 29.11.2026
 - Gehaltene Pfeiltaste beantwortet nicht gleich die nächste Aufgabe; Hinweise werden vorgelesen
 

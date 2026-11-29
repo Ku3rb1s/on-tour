@@ -325,6 +325,7 @@
     "Mein Adventskalender: {s} ⭐": "My Advent calendar: {s} ⭐",
     "Türchen-Serie": "Door streak",
     "{n} Tage": "{n} days",
+    "{n} Tag": "{n} day",
     "Türchen geschafft": "Door done",
     "Neuer Avatar freigeschaltet: {e} – du findest ihn jetzt in der Avatar-Auswahl.": "New avatar unlocked: {e} – you’ll now find it in the avatar picker.",
     "Frohe Weihnachten! Du hast {s} Sterne gesammelt.": "Merry Christmas! You collected {s} stars.",

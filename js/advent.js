@@ -220,7 +220,7 @@ const Advent = (() => {
     let s = summary();
     if (!s.done.length) s = summary(s.Y - 1);   // im November: noch die letzte Saison
     if (!s.done.length) return [];
-    return [[tx('Adventskalender {y}', { y: s.Y }), `${tx('{n} von 24 Türchen', { n: s.done.length })} · ${s.total} ⭐`], ...(s.best ? [[tx('Türchen-Serie'), tx('{n} Tage', { n: s.best })]] : [])];
+    return [[tx('Adventskalender {y}', { y: s.Y }), `${tx('{n} von 24 Türchen', { n: s.done.length })} · ${s.total} ⭐`], ...(s.best ? [[tx('Türchen-Serie'), tx(s.best === 1 ? '{n} Tag' : '{n} Tage', { n: s.best })]] : [])];
   }
   return { active: !!doorParam || params.has('advent'), door: () => door, today, season, isOpen, tour, load, rng, starsFor, starsSub, starRow, maxStars,
     record, achOk, summary, showIntro, start, shareImage, prepareImage, statRows, calendarUrl, FINAL, AVATARS };

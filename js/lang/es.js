@@ -325,6 +325,7 @@
     "Mein Adventskalender: {s} ⭐": "Mi calendario de Adviento: {s} ⭐",
     "Türchen-Serie": "Racha de ventanas",
     "{n} Tage": "{n} días",
+    "{n} Tag": "{n} día",
     "Türchen geschafft": "Ventana superada",
     "Neuer Avatar freigeschaltet: {e} – du findest ihn jetzt in der Avatar-Auswahl.": "Nuevo avatar desbloqueado: {e}. Ya lo tienes en la selección de avatar.",
     "Frohe Weihnachten! Du hast {s} Sterne gesammelt.": "¡Feliz Navidad! Has reunido {s} estrellas.",

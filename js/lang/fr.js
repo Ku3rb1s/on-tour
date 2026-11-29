@@ -325,6 +325,7 @@
     "Mein Adventskalender: {s} ⭐": "Mon calendrier de l’Avent : {s} ⭐",
     "Türchen-Serie": "Série de cases",
     "{n} Tage": "{n} jours",
+    "{n} Tag": "{n} jour",
     "Türchen geschafft": "Case réussie",
     "Neuer Avatar freigeschaltet: {e} – du findest ihn jetzt in der Avatar-Auswahl.": "Nouvel avatar débloqué : {e} – tu le trouves maintenant dans le choix d’avatar.",
     "Frohe Weihnachten! Du hast {s} Sterne gesammelt.": "Joyeux Noël ! Tu as récolté {s} étoiles.",

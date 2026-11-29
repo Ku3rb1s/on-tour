@@ -325,6 +325,7 @@
     "Mein Adventskalender: {s} ⭐": "Min julekalender: {s} ⭐",
     "Türchen-Serie": "Lukerekke",
     "{n} Tage": "{n} dager",
+    "{n} Tag": "{n} dag",
     "Türchen geschafft": "Luken klart",
     "Neuer Avatar freigeschaltet: {e} – du findest ihn jetzt in der Avatar-Auswahl.": "Ny avatar låst opp: {e} – du finner den nå i avatarvalget.",
     "Frohe Weihnachten! Du hast {s} Sterne gesammelt.": "God jul! Du har samlet {s} stjerner.",
