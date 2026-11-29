@@ -3,7 +3,7 @@
    gezogen aus 12 fest gebauten (data/tour.json, scripts/build-data.js): Erkennen (4 Titel), Älter oder neuer, Hit or Miss
    (Behauptung wie in Hit or Miss), Gold-Frage (Wer singt? / Aus welchem Jahr?). Keine Leben, nur Sterne:
    1 Stern ab 3 richtigen, 2 ab 5, 3 bei allen 6. Mit 1 Stern ist die nächste Station offen. Konzept: KONZEPT.md */
-const APP_VERSION = '1.4.6', APP_DATE = '28.11.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
+const APP_VERSION = '1.4.7', APP_DATE = '29.11.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
 // Eigene Version für data/tour.json – nur erhöhen, wenn sich die Songdaten geändert haben (scripts/build-data.js)
 const DATA_V = 'd22';
 const $ = s => document.querySelector(s);
@@ -1041,6 +1041,7 @@ self.liveLang = () => {
   if (G && !$('#end').classList.contains('hidden')) renderEndList();
 };
 document.addEventListener('keydown', e => {
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;   // gehaltene Pfeiltaste beantwortet nicht gleich die nächste Aufgabe
   if ($('#game').classList.contains('hidden') || sheet.open || stSheet.open || $('#askDlg').open || e.target.matches?.('input,select,textarea')) return;
   const q = curQ(); if (!q) return;
   if (e.key === 'm' || e.key === 'M') { opt.muted = !opt.muted; applyVol(); return; }
