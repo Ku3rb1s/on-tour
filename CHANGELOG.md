@@ -1,5 +1,8 @@
 # Neuerungen
 
+## 1.4.9 – 29.11.2026
+- Einstellungen: „1 Station geschafft“ statt „1 Stationen geschafft“
+
 ## 1.4.8 – 29.11.2026
 - Statistik: „Türchen-Serie: 1 Tag“ statt „1 Tage“
 

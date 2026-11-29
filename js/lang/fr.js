@@ -11,6 +11,7 @@
     "{n} Mrd.": "{n} milliards",
     "{n} Stationen": "{n} étapes",
     "{n} Stationen geschafft": "{n} étapes réussies",
+    "1 Station geschafft": "1 étape réussie",
     "{n} Streams (Stand {d})": "{n} d’écoutes (au {d})",
     "{n} von {m}": "{n} sur {m}",
     "{n} von {m} Sternen": "{n} étoiles sur {m}",

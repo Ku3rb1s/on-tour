@@ -11,6 +11,7 @@
     "{n} Mrd.": "{n} billion",
     "{n} Stationen": "{n} stops",
     "{n} Stationen geschafft": "{n} stops completed",
+    "1 Station geschafft": "1 stop completed",
     "{n} Streams (Stand {d})": "{n} streams (as of {d})",
     "{n} von {m}": "{n} of {m}",
     "{n} von {m} Sternen": "{n} of {m} stars",

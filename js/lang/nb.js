@@ -11,6 +11,7 @@
     "{n} Mrd.": "{n} mrd.",
     "{n} Stationen": "{n} stopp",
     "{n} Stationen geschafft": "{n} stopp klart",
+    "1 Station geschafft": "1 stopp klart",
     "{n} Streams (Stand {d})": "{n} strømminger (per {d})",
     "{n} von {m}": "{n} av {m}",
     "{n} von {m} Sternen": "{n} av {m} stjerner",

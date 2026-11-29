@@ -3,7 +3,7 @@
    gezogen aus 12 fest gebauten (data/tour.json, scripts/build-data.js): Erkennen (4 Titel), Älter oder neuer, Hit or Miss
    (Behauptung wie in Hit or Miss), Gold-Frage (Wer singt? / Aus welchem Jahr?). Keine Leben, nur Sterne:
    1 Stern ab 3 richtigen, 2 ab 5, 3 bei allen 6. Mit 1 Stern ist die nächste Station offen. Konzept: KONZEPT.md */
-const APP_VERSION = '1.4.8', APP_DATE = '29.11.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
+const APP_VERSION = '1.4.9', APP_DATE = '29.11.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
 // Eigene Version für data/tour.json – nur erhöhen, wenn sich die Songdaten geändert haben (scripts/build-data.js)
 const DATA_V = 'd22';
 const $ = s => document.querySelector(s);
@@ -922,7 +922,7 @@ function applyTheme() {
 function renderSettings() {
   $('#subDesign').textContent = tx((THEMES.find(x => x[0] === opt.theme) || THEMES[0])[1]);
   $('#langSel').innerHTML = langOptions();
-  $('#subStats').textContent = tx('{n} von {m} Sternen', { n: totalStars(tourOf()), m: STATIONS.length * 3 }) + ' · ' + tx('{n} Stationen geschafft', { n: doneCount(tourOf()) });
+  $('#subStats').textContent = tx('{n} von {m} Sternen', { n: totalStars(tourOf()), m: STATIONS.length * 3 }) + ' · ' + (doneCount(tourOf()) === 1 ? tx('1 Station geschafft') : tx('{n} Stationen geschafft', { n: doneCount(tourOf()) }));
   if (DATA) $('#streamsInfo').textContent = tx('Spotify-Streams von kworb.net, Stand {d}. Die Zahlen wachsen – darum gibt es nur „über …“-Fragen.', { d: fmtDate(DATA.streamsAt) });
   $('#appVersion').innerHTML = `On Tour · ${tx('Version')} ${APP_VERSION} · ${APP_DATE}<span>${tx('Neuerungen ansehen')} ›</span>`;
   applyTheme(); applyVol();

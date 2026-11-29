@@ -11,6 +11,7 @@
     "{n} Mrd.": "{n} mil millones",
     "{n} Stationen": "{n} paradas",
     "{n} Stationen geschafft": "{n} paradas superadas",
+    "1 Station geschafft": "1 parada superada",
     "{n} Streams (Stand {d})": "{n} de reproducciones (a {d})",
     "{n} von {m}": "{n} de {m}",
     "{n} von {m} Sternen": "{n} de {m} estrellas",
