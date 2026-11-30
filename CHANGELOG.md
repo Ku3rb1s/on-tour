@@ -1,5 +1,8 @@
 # Neuerungen
 
+## 1.4.10 – 30.11.2026
+- Erscheinungsjahre korrigiert (z. B. „Summer Nights“ 1978, „I See Fire“ 2013)
+
 ## 1.4.9 – 29.11.2026
 - Einstellungen: „1 Station geschafft“ statt „1 Stationen geschafft“
 
