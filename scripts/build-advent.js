@@ -193,7 +193,7 @@ async function mbYear(A, T) {
       const j = await r.json();
       const ys = (j.recordings || []).filter(rec => rec.score >= 70 && HM.titleKey(rec.title) === HM.titleKey(T)
         && (rec['artist-credit'] || []).some(c => similar(c.name || '', A0) || similar(c.artist?.name || '', A0)))
-        .map(rec => +String(rec['first-release-date'] || '').slice(0, 4)).filter(y => y >= 1920 && y <= 2026).sort((a, b) => a - b);
+        .map(rec => +String(rec['first-release-date'] || '').slice(0, 4)).filter(y => y >= 1920 && y <= new Date().getFullYear()).sort((a, b) => a - b);
       const res = ys.length ? { y: ys[0], n: ys.filter(y => y <= ys[0] + 1).length } : { y: 0, n: 0 };
       mbCache[k] = res;
       if (Object.keys(mbCache).length % 20 === 0) fs.writeFileSync(MB_FILE, JSON.stringify(mbCache));
@@ -236,7 +236,7 @@ function falseArtists(s, n, pool, R) {
 /** 3 falsche Jahre (nah am echten, mindestens 2 auseinander, nicht in der Zukunft) */
 function falseYears(s, R) {
   if (!s.q) return null;
-  const offs = shuffle([-12, -10, -8, -6, -4, 4, 6, 8, 10, 12], R).filter(d => s.y + d <= 2026 && s.y + d >= 1930), pick = [];
+  const offs = shuffle([-12, -10, -8, -6, -4, 4, 6, 8, 10, 12], R).filter(d => s.y + d <= new Date().getFullYear() && s.y + d >= 1930), pick = [];
   for (const d of offs) { if (pick.length >= 3) break; if (!pick.some(x => Math.abs(x - d) < 4)) pick.push(d); }
   return pick.length === 3 ? pick.map(d => s.y + d) : null;
 }

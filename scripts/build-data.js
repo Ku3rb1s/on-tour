@@ -279,7 +279,7 @@ function keepStation(name, st) {
       const refs = [e.s, e.a, e.b, ...(e.k === 'rec' ? e.o : []), e.c?.o].filter(x => x != null);
       if (refs.some(i => !S(i))) throw new Error('Song fehlt');
       if (q.k === 'old' && !orderOk(q.a, q.b)) throw new Error('Jahre');
-      if (q.k === 'year' && !falseYears(q.s, Math.random)) throw new Error('Jahr');
+      if (q.k === 'year' && (!falseYears(q.s, Math.random) || e.o?.includes(q.s.y))) throw new Error('Jahr');   // korrigiertes Jahr darf keine der falschen Antworten sein
       if (q.k === 'claim') { const c = { ...q.c, s: q.s, hide: null }; if (!HM.verify(c)) throw new Error('Behauptung'); q.c = c; }
       return q;
     });
