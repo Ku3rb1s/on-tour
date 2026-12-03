@@ -905,13 +905,14 @@ function goMap() {
   if (G && !G.ended) G.ended = true;
   if (!G && Advent.active && !$('#advent').classList.contains('hidden')) { location.href = location.pathname; return; }   // Logo auf dem Türchen-Bildschirm: zur Karte von On Tour
   if (G?.t.kind === 'advent' || (!G && Advent.active)) { const n = G?.st.n || Advent.door(); G = null; applyTourColor(null); return Advent.showIntro(n); }
-  const idx = G?.idx;
+  const idx = G?.tid === 'bonus' ? null : G?.idx;   // Bonus-Station: idx gehört zur Bonus-Liste, nicht zur Karte → oben bleiben
+  const wasBonus = G?.tid === 'bonus';
   if (G) { view = G.tid === 'bonus' ? 'main' : G.tid; LS.set('view', view); }   // zurück zur Karte der Tour, in der gespielt wurde (bleibt nach dem Neuladen)
   G = null;
   show('home');
   renderHome();
   const t = curTour(), target = !t ? 0 : fresh?.opened ? t.stations.findIndex(s => s.sid === fresh.opened) : idx ?? openCount(t) - 1;
-  requestAnimationFrame(() => scrollToStation(target));
+  requestAnimationFrame(() => wasBonus ? window.scrollTo({ top: 0 }) : scrollToStation(target));
   setTimeout(() => { fresh = null; $$('#map .stn.fresh,#map .stn.opened').forEach(el => el.classList.remove('fresh', 'opened')); }, 3200);
 }
 

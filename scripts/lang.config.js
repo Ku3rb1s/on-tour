@@ -10,6 +10,7 @@ module.exports = {
     'Nur Deutsch', 'Milliarden-Club', 'Duette', 'Deutsche Hits aus allen Jahrzehnten', 'Über 1 Milliarde Streams', 'Songs mit Gast-Stars',   // BONUS
     'Die großen Klassiker', 'Swing-Weihnacht', 'Nikolaus: Wer singt?', 'Deutsche Weihnacht', 'Winterhits ohne Weihnachten', 'Weihnachten der 2010er',   // Adventskalender (data/advent.json, Thema je Tür)
     'Der Jahresrückblick: die größten Hits des Jahres', 'Heiligabend-Finale',
+    'Aus dem Adventskalender',   // shared/js/profile.js (Avatar-Hinweis, über t(name))
     'Grunge', 'Britpop', 'Techno & Eurodance', 'Hip-Hop', 'French House', 'R&B & Crunk', 'Deutschpop', 'EDM', 'Deutschrap', 'K-Pop', 'Latin', 'Die größten Hits jetzt'],
   keep: ['OLED', 'Design', 'Hit or Miss', 'Beat', 'Pop', 'Disco', 'MTV', 'Grunge', 'Britpop', 'EDM', 'Latin', 'Rock ’n’ Roll', 'Motown & Soul', 'Rock & Flower Power', 'Techno & Eurodance', 'R&B & Crunk', 'French House', 'Punk & Rock', 'Version', 'Streams', 'Vibration', 'Perfekt!'],
 };

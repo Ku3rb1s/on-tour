@@ -4,6 +4,7 @@
 - Adventskalender aus der App wird nicht mehr als Tour angezeigt (Zurücksetzen hätte sonst die Kalender-Sterne gelöscht)
 - Überschriften in Künstler-Touren übersetzt
 - Musik stoppt, wenn die Seite in den Hintergrund geht
+- Nach einer Bonus-Station führt „Zur Karte“ nach oben statt zur ersten Station
 
 ## 1.4.10 – 30.11.2026
 - Erscheinungsjahre korrigiert (z. B. „Summer Nights“ 1978, „I See Fire“ 2013)
