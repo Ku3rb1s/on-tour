@@ -3,7 +3,7 @@
    gezogen aus 12 fest gebauten (data/tour.json, scripts/build-data.js): Erkennen (4 Titel), Älter oder neuer, Hit or Miss
    (Behauptung wie in Hit or Miss), Gold-Frage (Wer singt? / Aus welchem Jahr?). Keine Leben, nur Sterne:
    1 Stern ab 3 richtigen, 2 ab 5, 3 bei allen 6. Mit 1 Stern ist die nächste Station offen. Konzept: KONZEPT.md */
-const APP_VERSION = '1.4.10', APP_DATE = '30.11.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
+const APP_VERSION = '1.4.11', APP_DATE = '03.12.2026'; // bei jedem Update erhöhen + CHANGELOG.md ergänzen
 // Eigene Version für data/tour.json – nur erhöhen, wenn sich die Songdaten geändert haben (scripts/build-data.js)
 const DATA_V = 'd24';
 const $ = s => document.querySelector(s);
@@ -237,6 +237,8 @@ async function playSong(s, retry = true, restart = true) {
   }
 }
 function stopAudio() { for (const p of players) p.pause(); renderPlaying(); }
+// Seite im Hintergrund (anderer Tab, App gewechselt): Musik aus – wie in der App
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopAudio(); });
 function renderPlaying() {
   const on = !active.paused && active._id;
   $$('[data-song]').forEach(el => el.classList.toggle('playing', !!on && +el.dataset.song === active._id));
@@ -290,9 +292,9 @@ function pickQuestions(pool, count = Q_PER_STATION) {
 // Überschrift je Art – in Künstler-Touren mit dem Namen des Stars
 function kindText(q) {
   const a = G?.t.kind === 'artist' ? G.t.artist.A : null;
-  if (a && q.k === 'rec') return [KIND.rec[0], tx('Welcher Song von {a} läuft?', { a })];
-  if (a && q.k === 'old') return [KIND.old[0], tx('Was kam zuerst?')];
-  if (q.k === 'feat') return [KIND.feat[0], tx('Mit wem singt {a} hier?', { a: a || '' })];
+  if (a && q.k === 'rec') return [tx(KIND.rec[0]), tx('Welcher Song von {a} läuft?', { a })];
+  if (a && q.k === 'old') return [tx(KIND.old[0]), tx('Was kam zuerst?')];
+  if (q.k === 'feat') return [tx(KIND.feat[0]), tx('Mit wem singt {a} hier?', { a: a || '' })];
   if (a && q.k === 'claim') return [tx('Streams'), tx(KIND.claim[1])];
   if (q.k === 'fact') return [tx(KIND.fact[0]), inLang(q.q)];
   return [tx(KIND[q.k][0]), tx(KIND[q.k][1])];
@@ -702,6 +704,7 @@ function scrollToStation(i, smooth = false) {
 
 /* ---------- Startseite: Haupt-Tour · Künstler (Auswahl) · eine Künstler-Tour ---------- */
 let view = LS.get('view', 'main');   // 'main' | 'artists' | 'a:<Künstler-id>'
+if (!(view === 'main' || view === 'artists' || /^a:/.test(view))) view = 'main';   // z. B. „advent“ aus einer alten App-Version – ist keine Tour (Zurücksetzen löschte sonst die Kalender-Sterne)
 const curTour = () => view === 'artists' ? null : tourOf(view);
 function setView(v) { view = v; LS.set('view', v); renderHome(); window.scrollTo(0, 0); }
 function renderHome() {
